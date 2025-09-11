@@ -3,3 +3,5 @@
 2.  One thing that I learned as I followed the tutorial was that you have to use similar versions of unity or the same in order to make sure you don't have any errors or have problems that can't be solved within the video. I also learned that you can 
 
 3.  As mentioned above, I struggled to match my unity game to the one in the frappy bird tutorial so I had to learn how to download a different version and restart my progress to address this issue.
+
+4. For my real game, I decided I want to do a tower defense game similar to PvZ in the sidescroller-esque genre.
