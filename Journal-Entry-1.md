@@ -1,5 +1,3 @@
-[copy and pasted from google docs]
-
 1.What have you learned from watching recent development in game & simulation development ?
 I learned a few things, one of which being that you have to be amicable to change constantly. You will start with a idea developed or undeveloped and then depending on your skills and your environment, your idea will take new forms and shapes which can lead to even greater ideas. I also learned it's important to have backups and a base incase of problems.
 
