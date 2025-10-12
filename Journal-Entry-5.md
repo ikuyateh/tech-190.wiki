@@ -4,9 +4,9 @@ I learned that some if not most tutorials are outdated and that means you cannot
 
 2. What have you learned on Unity ?
 
-b
+I learned how to properly code different screens and how to .
 
 3. What issues you encountered and how can we addressed them?
 
-c
+I struggled to come up with cohesive art for the game so I used tutorials and inspiration from pinterest.
 
