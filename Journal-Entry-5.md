@@ -4,7 +4,7 @@ I learned that some if not most tutorials are outdated and that means you cannot
 
 2. What have you learned on Unity ?
 
-I learned how to properly code different screens and how to .
+I learned how to properly code the base for my drag and drop system and how to replace current assets with more recent ones.
 
 3. What issues you encountered and how can we addressed them?
 
