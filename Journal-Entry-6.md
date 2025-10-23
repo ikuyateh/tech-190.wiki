@@ -4,9 +4,9 @@ I learned that making UI and art isn't just about drawing but also about making 
 
 2. What have you learned on Unity ?
 
-b
+Unity has a feature called pixel perfect which helps you make your pixel art game resemble popular games from the NES. Its important to look at compression and make sure you have it off; or else the pixel art will turn out blurry and unclean. You also have to make sure you format it to a proper size for unity and unity allows you to make a placeholder to check sizing in game before you create final art.
 
 3. What issues you encountered and how can we addressed them?
 
-c
+I struggled to make my character clearly match the theme of my game. I fixed this by going through multiple iterations of the character and only taking what I like from each one. I also tried to look at my character outside of the game to make sure it was recognizable and could stand up on it's own.
 
