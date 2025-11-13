@@ -4,7 +4,8 @@ a
 
 2. What have you learned on Unity ?
 
-b
+I learned how to use package manager as well as how to create actions maps to create a movement system.
+
 
 3. What issues you encountered and how can we addressed them?
 
