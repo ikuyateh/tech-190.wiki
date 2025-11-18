@@ -1,6 +1,6 @@
 1. What have you learned from watching recent development in game & simulation development ?
 
-a
+I learned that working in steps makes the game development process easier because you always know what you need to get done and what the next step will be.
 
 2. What have you learned on Unity ?
 
@@ -9,5 +9,5 @@ I learned how to use package manager as well as how to create actions maps to cr
 
 3. What issues you encountered and how can we addressed them?
 
-c
+I was struggling to make my animations match my desired direction so I used a tutorial that taught me how to reverse animations to get multiple directions.
 
