@@ -4,7 +4,7 @@ a
 
 2. What have you learned on Unity ?
 
-b
+I learned how to add event functions to different buttons.
 
 3. What issues you encountered and how can we addressed them?
 
