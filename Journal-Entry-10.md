@@ -4,7 +4,7 @@ I learned that spending a lot of time on something isn't always the best. If it 
 
 2. What have you learned on Unity ?
 
-I learned how to add event functions to different buttons, and an easy way to make a quit button using a function holding the application.quit method. I also learned how unity's debug system and hoe to effectively use its error messages to fix your code.
+I learned how to add event functions to different buttons, and an easy way to make a quit button using a function holding the application.quit method. I also learned how unity's debug system and how to effectively use its error messages to fix your code.
 
 3. What issues you encountered and how can we addressed them?
 
